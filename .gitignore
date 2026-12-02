@@ -1,0 +1,40 @@
+# Unity makes these again when the project opens
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# builds and pictures go to GitHub Releases, not the repo
+/[Bb]uilds/
+/[Bb]uild/
+/Shots/
+*.log
+
+# your code editor's files
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# crash reports and the OS's own files
+sysinfo.txt
+crashlytics-build.properties
+.DS_Store
+Thumbs.db
